@@ -5,23 +5,29 @@
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
+| first_name     | string    | not null                  |
+| last_name      | string    | not null                  |
 | username       | string    | not null,                 |
 | email          | string    | not null, unique          |
-| hashedPassword | string    | not null, unique          |
+| hash_password  | string    | not null, unique          |
 | created_at     | datetime  | not null                  |
-| updated-at     | datetime  | not null                  |
+| updated_at     | datetime  | not null                  |
 
-## `fauxtweets`
+## `businesses`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| content     | string    | not null              |
-| userId      | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| name        | string    | not null              |
+| address     | string    | not null              |
+| city        | string    | not null              |
+| state       | string    | not null              |
+| description | string    | not null              |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
-* `userId` references `users` table
+* `user_id` references `users` table
 
 ## `fauxcomments`
 
