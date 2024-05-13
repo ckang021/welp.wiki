@@ -2,7 +2,7 @@
 
 Welp, here's a Yelp Clone that features many different businesses where users can search for and review businesses. Users will also have the capability to create businesses or even leave behind reviews and images of the businesses they visited!
 
-## 1. New account creation, log in, log out, and guest/demo login
+## New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
@@ -10,30 +10,32 @@ Welp, here's a Yelp Clone that features many different businesses where users ca
 * Logged in users are directed to their profile page which displays their fauxtweets.
 * Logged out users are directed to a page displaying several recent fauxtweets.
 
-## 2. FauxTweets
+# Businesses
+* Users should be able to view all businesses.
+* Users should be able to add their own business.
+* Users should be able to update their business information.
+* Users should be able to delete their business.
 
-* Logged in users can post fauxtweets.
-* Logged in users can edit and delete their own fauxtweets.
-* All users can view a sampling of the most recent fauxtweets.
+# Reviews
+* Users should be able to view all reviews on a business.
+* Users should be able to add a review to a business
+* Users should be able to update their review on a business.
+* Users should be able to delete their review from a business.
 
-## 3. FauxComments
+# Search/Filter
+* Users should be able to search by name, category, and or price.
+* Users should be able to view the results of their search.
 
-* Logged in users can post fauxcomments on fauxtweets.
-* Logged in users can edit and delete their own fauxcomments.
-* All users can view fauxcomments on fauxtweets.
+# Images
+* Users should be able to view all images on an associated business.
+* Users should be able to add an image to either their business or a business they have visited.
+* Users should be able to remove their images from a business.
 
-## 4. FauxLikes
+# Future Features
 
-* Logged in users can fauxlike fauxtweets and fauxcomments.
-* Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
-
-## 5. FauxTags
-
-* Logged in users can add fauxtags to their fauxtweets.
-* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
-
-## 6. Bonus Features
-
-* Display a list of recent commonly used fauxtags.
-* Users can search for other users to view all of their fauxtweets.
+* Bonus: Google Maps API
+Users should be able to see business locations on google maps.
+* Bonus: Friends
+Users should be able to view their friends reviews and images.
+Users should be able to add new friends.
+Users should be able to remove friends.
