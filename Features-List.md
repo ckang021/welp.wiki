@@ -34,9 +34,9 @@ Welp, here's a Yelp Clone that allows users to search for and review a variety o
 These are some future features that will be implemented...
 
 ## Bonus: Google Maps API 🗺️
-* Users should be able to see business locations on google maps.
+* Users should be able to see business locations on Google Maps.
 
 ## Bonus: Friends 👥
-* Users should be able to view their friends reviews and images.
+* Users should be able to view their friend's reviews and images.
 * Users should be able to add new friends.
 * Users should be able to remove friends.
