@@ -18,7 +18,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
+| owner_id    | integer   | not null, foreign key |
 | name        | string    | not null              |
 | address     | string    | not null              |
 | city        | string    | not null              |
