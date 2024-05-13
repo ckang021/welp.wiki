@@ -1,4 +1,4 @@
-# Welcome to the Welp wiki! 📚
+# Welcome to the `Welp` wiki! 📚
 This is a clone of the Yelp website, but we are Welp. The following technologies were used to create this clone:
 * Python (Flask, SQLAlchemy)
 * JavaScript (React, Redux)
