@@ -1,6 +1,6 @@
 # Features List
 
-Welp, here's a Yelp Clone that features many different businesses where users can search for and review businesses. Users will also have the capability to create businesses or even leave behind reviews and images of the businesses they visited!
+Welp, here's a Yelp Clone that allows users to search for and review a variety of businesses. Users will also have the capability to create and update their own businesses, and leave behind reviews and images of the businesses they visited!
 
 ## New account creation, log in, log out, and guest/demo login
 
