@@ -27,7 +27,7 @@ Welp, here's a Yelp Clone that allows users to search for and review a variety o
 
 ## Images 📸
 * Users should be able to view all images on an associated business.
-* Users should be able to add an image to either their business or a business they have visited.
+* Users should be able to add an image to either their business.
 * Users should be able to remove their images from a business.
 
 # Future Features 🔮
