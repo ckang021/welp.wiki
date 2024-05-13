@@ -10,25 +10,25 @@ Welp, here's a Yelp Clone that allows users to search for and review a variety o
 * Logged out users are directed to the homepage.
 
 ## Businesses 🏪
-* Users should be able to view all businesses.
-* Users should be able to add their own business.
-* Users should be able to update their business information.
-* Users should be able to delete their business.
+* Users will be able to view all businesses.
+* Users can add their own business.
+* Users can update their business information.
+* Users can delete their business.
 
 ## Reviews ⭐️
-* Users should be able to view all reviews on a business.
-* Users should be able to add a review to a business
-* Users should be able to update their review on a business.
-* Users should be able to delete their review from a business.
+* Users can view all reviews on a business.
+* Users can add a review to a business
+* Users can update their review on a business.
+* Users can delete their review from a business.
 
 ## Search/Filter 🔎
-* Users should be able to search by name, category, and or price.
-* Users should be able to view the results of their search.
+* Users can search by name, review, location, and average rating.
+* Users can view the results of their search.
 
 ## Images 📸
-* Users should be able to view all images on an associated business.
-* Users should be able to add an image to either their business.
-* Users should be able to remove their images from a business.
+* Users can view all images on an associated business.
+* Users can add an image to their business.
+* Users can remove their images from a business.
 
 # Future Features 🔮
 These are some future features that will be implemented...
