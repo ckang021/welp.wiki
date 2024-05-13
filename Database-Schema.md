@@ -42,15 +42,16 @@
 
 * `business_id` references `businesses` table
 
-## `fauxlikes`
+## `reviews`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| user_id       | integer   | not null, foreign key          |
+| business_id   | integer   | not null, foreign key          |
+| review        | string    |                                |
+| rating        | integer   |                                |
 
-* `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
+* `user_id` references `users` table
+* `business_id` references `businesses` table
+
