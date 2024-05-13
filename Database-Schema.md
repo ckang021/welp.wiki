@@ -29,19 +29,18 @@
 
 * `user_id` references `users` table
 
-## `fauxcomments`
+## `business_images`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
+| business_id   | integer   | not null              |
+| url           | string    | not null              |
+| preview       | boolean   | not null              |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-* `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `business_id` references `businesses` table
 
 ## `fauxlikes`
 
