@@ -10,14 +10,14 @@ Welp, here's a Yelp Clone that allows users to search for and review a variety o
 * Logged out users are directed to the homepage.
 
 ## Businesses 🏪
-* Users will be able to view all businesses.
+* Users can view all businesses.
 * Users can add their own business.
 * Users can update their business information.
 * Users can delete their business.
 
 ## Reviews ⭐️
-* Users can view all reviews on a business.
-* Users can add a review to a business
+* Users can view all reviews on a business, theirs and other users.
+* Users can add a review to a business.
 * Users can update their review on a business.
 * Users can delete their review from a business.
 
