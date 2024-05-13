@@ -2,7 +2,7 @@
 
 Welp, here's a Yelp Clone that allows users to search for and review a variety of businesses. Users will also have the capability to create and update their own businesses, and leave behind reviews and images of the businesses they visited!
 
-## Users/ User Authentication🧑‍💻
+## Users/User Authentication🧑‍💻
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like creating a business and leaving reviews).
