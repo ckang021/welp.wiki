@@ -30,7 +30,7 @@ Welp, here's a Yelp Clone that allows users to search for and review a variety o
 * Users should be able to add an image to either their business or a business they have visited.
 * Users should be able to remove their images from a business.
 
-# Future Features
+# Future Features 🔮
 
 * Bonus: Google Maps API 🗺️
 Users should be able to see business locations on google maps.
