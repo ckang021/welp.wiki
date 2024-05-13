@@ -2,30 +2,35 @@
 
 ## `users`
 
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| first_name     | string    | not null                  |
-| last_name      | string    | not null                  |
-| username       | string    | not null,                 |
-| email          | string    | not null, unique          |
-| hash_password  | string    | not null, unique          |
-| created_at     | datetime  | not null                  |
-| updated_at     | datetime  | not null                  |
+| column name      | data type | details                   |
+|------------------|-----------|---------------------------|
+| id               | integer   | not null, primary key     |
+| first_name       | string    | not null                  |
+| last_name        | string    | not null                  |
+| username         | string    | not null,                 |
+| email            | string    | not null, unique          |
+| hashed_password  | string    | not null, unique          |
+| city             | string    |                           |
+| state            | string    |                           |
+| preview_image    | string    |                           |
+| created_at       | datetime  | not null                  |
+| updated_at       | datetime  | not null                  |
 
 ## `businesses`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| owner_id    | integer   | not null, foreign key |
-| name        | string    | not null              |
-| address     | string    | not null              |
-| city        | string    | not null              |
-| state       | string    | not null              |
-| description | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| owner_id       | integer   | not null, foreign key |
+| name           | string    | not null              |
+| address        | string    | not null              |
+| city           | string    | not null              |
+| state          | string    | not null              |
+| hours          | string    | not null              |
+| description    | string    | not null              |
+| preivew_image  | string    | not null              |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
 
 * `user_id` references `users` table
 
@@ -36,9 +41,7 @@
 | id            | integer   | not null, primary key |
 | business_id   | integer   | not null              |
 | url           | string    | not null              |
-| preview       | boolean   | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+
 
 * `business_id` references `businesses` table
 
@@ -50,7 +53,9 @@
 | user_id       | integer   | not null, foreign key          |
 | business_id   | integer   | not null, foreign key          |
 | review        | string    |                                |
-| rating        | integer   |                                |
+| star_rating   | integer   |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 * `user_id` references `users` table
 * `business_id` references `businesses` table
