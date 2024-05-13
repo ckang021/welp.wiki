@@ -8,3 +8,7 @@ A detailed list of all the features and functionalities.
 
 ## [Database Schema](https://github.com/ckang021/welp/wiki/Database-Schema)
 A schema of our entire database and all tables.
+
+## [User Stories](https://github.com/ckang021/welp/wiki/User-Stories)
+A rundown of the user experience on Welp.
+
