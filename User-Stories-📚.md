@@ -1,6 +1,6 @@
 # User Stories 📚
 
-## Users
+## Users 👥
 
 ### Sign Up
 
@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
-## Businesses
+## Businesses 🏪
 
 ### View business
 
@@ -72,7 +72,7 @@
   * Route: `/:business_id`
     * Delete a business owned by current user. Upon deletion, redirect to page listing of all business owned by current user at <route>.
 
-## Reviews
+## Reviews ⭐️
 
 ### View reviews
 
@@ -98,4 +98,38 @@
   * Route: `/:business_id/reviews`
     * Delete a review and rating posted by current user.
 
+## Business Images 📸
+
+### View Images
+* Logged in or visiting users can view images of the specific business that they visit and can also see their preview image when searching for varying businesses.
+ * Route: `/:business_id/
+
+### Create Images 
+* Logged in users that own the business can create images to be displayed on their business landing page.
+* Utilizing links from their images, they can enter them into the business form page to be added into their landing page.
+* Images will appear at the top of the landing page for users to see right away.
+* If I am not the owner of this business, I will not have any access to editing the business landing page
+ * Route: `/:business_id`
+
+### Remove Images
+* Logged in users that own the business can remove any images that may seem uncorrelated to the user’s owned business.
+* If I am the owner of the business, I should be able to see a edit business button
+* In doing so, I can see the images that are already uploaded and would just need to delete them. 
+* Once I click done, the images I deleted should be gone on the business landing page
+ * Route: `/:business_id/image_id`
+
+## Search/Filter 🔎
+
+### View Results of the Search/Filter
+* Logged in or visiting Users will be able search for specific businesses by name or filter by the average star rating, location, name, or review at the top center of the navigation bar.
+* The search bar will say “Search for businesses here…”
+* In entering the search, I should see a list of businesses or specific business based on what was searched for by name
+* Filtered searches, should see it filtered by location, average star rating, or reviews.
+ * Route: `/:business_id/<pagination/search>
+
+
+### Creating Search/Filters
+* When I type in a business name, I should see a result of the business load onto the page
+* When I filter the businesses by location, average star rating, or by reviews, I should see a list of businesses load onto the page.
+* Route: `/:business_id/<pagination/search>
 
