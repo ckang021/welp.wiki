@@ -43,53 +43,53 @@
 ### View business
 
 * As a logged-in user or visitor, be able to see all business listings.
- * Route:
-  * Show all listings.
+  * Route:
+    * Show all listings.
 
 * As a logged-in user or visitor, be able to see the details of a listing.
- * Route:
-  * Show a listing, including details and reviews.
+  * Route:
+    * Show a listing, including details and reviews.
 
 * As a logged-in user, be able to see all owned businesses.
- * Route:
-  * Show all listings owned by current user.
+  * Route:
+    * Show all listings owned by current user.
 
 ### Create business
 
 * As a logged-in user, be able to create my own business listing.
- * Route:
-  * Create/submit new business. Upon submission, redirect to newly created business details page at <route>.
+  * Route:
+    * Create/submit new business. Upon submission, redirect to newly created business details page at <route>.
 
 ### Update business
 
 * As a logged-in user, be able to edit/update owned business listings.
- * Route:
-  * Update details of a business owned by current user. Upon submission, redirect to updated business details page at <route>.
+  * Route:
+    * Update details of a business owned by current user. Upon submission, redirect to updated business details page at <route>.
 
 ### Delete business
 
 * As a logged-in user, be able to delete owned business listings.
- * Route:
-  * Delete a business owned by current user. Upon deletion, redirect to page listing of all business owned by current user at <route>.
+  * Route:
+    * Delete a business owned by current user. Upon deletion, redirect to page listing of all business owned by current user at <route>.
 
 ## Reviews
 
 ### Create review
 
 * As a logged-in user, be able to create/submit a review of a business.
- * Route:
-  * Create and post a review, including a rating, of a business not owned by current user.
+  * Route:
+    * Create and post a review, including a rating, of a business not owned by current user.
 
 ### Update review
 
 * As a logged-in user, be able to edit/update reviews.
- * Route:
-  * Update a review and rating posted by current user.
+  * Route:
+    * Update a review and rating posted by current user.
 
 ### Delete review
 
 * As a logged-in user, be able to delete reviews.
- * Route:
-  * Delete a review and rating posted by current user.
+  * Route:
+    * Delete a review and rating posted by current user.
 
 
