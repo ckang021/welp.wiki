@@ -125,11 +125,11 @@
 * The search bar will say “Search for businesses here…”
 * In entering the search, I should see a list of businesses or specific business based on what was searched for by name
 * Filtered searches, should see it filtered by location, average star rating, or reviews.
- * Route: `/:business_id/<pagination/search>
+ * Route: `/:business_id/<pagination/search>`
 
 
 ### Creating Search/Filters
 * When I type in a business name, I should see a result of the business load onto the page
 * When I filter the businesses by location, average star rating, or by reviews, I should see a list of businesses load onto the page.
-* Route: `/:business_id/<pagination/search>
+* Route: `/:business_id/<pagination/search>`
 
