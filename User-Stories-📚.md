@@ -43,7 +43,7 @@
 ### View business
 
 * As a logged-in user or visitor, be able to see all business listings.
-  * Route: </>
+  * Route: `/`
     * Show all listings.
 
 * As a logged-in user or visitor, be able to see the details of a listing.
