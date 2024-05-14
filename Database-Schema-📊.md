@@ -1,5 +1,8 @@
 # **Database Schema** 📊
 
+<img width="991" alt="Welp DB Schema" src="https://github.com/ckang021/welp/assets/143563900/63ebd845-c3e3-476e-b940-ecd345f8b527">
+
+
 ## `users`
 
 | column name      | data type | details                   |
