@@ -52,8 +52,8 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, foreign key          |
 | business_id   | integer   | not null, foreign key          |
-| review        | string    |                                |
-| star_rating   | integer   |                                |
+| review        | string    | not null                       |
+| star_rating   | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
