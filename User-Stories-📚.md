@@ -47,49 +47,55 @@
     * Show all listings.
 
 * As a logged-in user or visitor, be able to see the details of a listing.
-  * Route: 
+  * Route: `/:business_id`
     * Show a listing, including details and reviews.
 
 * As a logged-in user, be able to see all owned businesses.
-  * Route:
+  * Route: `/current`
     * Show all listings owned by current user.
 
 ### Create business
 
 * As a logged-in user, be able to create my own business listing.
-  * Route:
+  * Route: `/`
     * Create/submit new business. Upon submission, redirect to newly created business details page at <route>.
 
 ### Update business
 
 * As a logged-in user, be able to edit/update owned business listings.
-  * Route:
+  * Route: `/:business_id`
     * Update details of a business owned by current user. Upon submission, redirect to updated business details page at <route>.
 
 ### Delete business
 
 * As a logged-in user, be able to delete owned business listings.
-  * Route:
+  * Route: `/:business_id`
     * Delete a business owned by current user. Upon deletion, redirect to page listing of all business owned by current user at <route>.
 
 ## Reviews
 
+### View reviews
+
+* As a logged-in user or visitor, be able to see all reviews of a business.
+  * Route: `/:business_id/reviews`
+    * Show all reviews of a listing.
+
 ### Create review
 
 * As a logged-in user, be able to create/submit a review of a business.
-  * Route:
+  * Route: `/:business_id/reviews`
     * Create and post a review, including a rating, of a business not owned by current user.
 
 ### Update review
 
 * As a logged-in user, be able to edit/update reviews.
-  * Route:
+  * Route: `/:business_id/reviews`
     * Update a review and rating posted by current user.
 
 ### Delete review
 
 * As a logged-in user, be able to delete reviews.
-  * Route:
+  * Route: `/:business_id/reviews`
     * Delete a review and rating posted by current user.
 
 
