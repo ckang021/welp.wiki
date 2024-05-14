@@ -47,7 +47,7 @@
     * Show all listings.
 
 * As a logged-in user or visitor, be able to see the details of a listing.
-  * Route:
+  * Route: 
     * Show a listing, including details and reviews.
 
 * As a logged-in user, be able to see all owned businesses.
