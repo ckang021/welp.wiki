@@ -102,7 +102,7 @@
 
 ### View Images
 * Logged in or visiting users can view images of the specific business that they visit and can also see their preview image when searching for varying businesses.
- * Route: `/:business_id/
+ * Route: `/:business_id`
 
 ### Create Images 
 * Logged in users that own the business can create images to be displayed on their business landing page.
