@@ -29,6 +29,7 @@
 | address        | string       | not null              |
 | city           | string       | not null              |
 | state          | string       | not null              |
+| category       | string       | not null              |
 | hours          | string       | not null              |
 | description    | string(200)  | not null              |
 | preivew_image  | string       | not null              |
