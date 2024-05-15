@@ -10,7 +10,7 @@
 | id               | integer      | not null, primary key     |
 | first_name       | string       | not null                  |
 | last_name        | string       | not null                  |
-| username         | string(20)   | not null,                 |
+| username         | string(20)   | not null, unique          |
 | email            | string(30)   | not null, unique          |
 | hashed_password  | string(20)   | not null, unique          |
 | city             | string       |                           |
