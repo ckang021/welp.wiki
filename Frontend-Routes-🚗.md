@@ -30,12 +30,10 @@ This page displays a signup form.
 
 #### Home page
 
-This page displays the ten most recent Businesses and their reviews, as well as a navigation bar with login/signup or logout buttons. Each Business has an update and delete button if it belongs to the currently logged in user. Logged in users can add reviews to the Businesses on this page.
+This page displays the ten most recent Businesses and their reviews, as well as a navigation bar with login/signup or logout buttons. Each Business has an update and delete button if it belongs to the currently logged in user. 
 
 * **Request:**
   * **GET /**
-  * **POST /bus/:id/reviews**
-  * **DELETE /bus/:id/reviews**
 
 ## BUSINESSES 🏪
 
