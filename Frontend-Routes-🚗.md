@@ -1,43 +1,87 @@
 # Frontend Routes 🚗
 
-## `/login`
+This web app uses the following frontend routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-### Log in page
+## USER AUTHENTICATION/AUTHORIZATION 👥
 
-This page displays a log in form
+### `/login`
 
-* `GET /login`
-* `POST /login`
+#### Log in page
 
-## `/signup`
+This page displays a log in form.
+
+* **Request:**
+  * **GET /login**
+  * **POST /login**
+
+### `/signup`
+
+#### Sign up page
 
 This page displays a signup form.
 
-### Sign up page
+* **Request:**
+  * **GET /signup**
+  * **POST /signup**
 
-* `GET /signup`
-* `POST /signup`
+## HOME PAGE 🏠
 
-## `/`
+### `/`
 
-This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons.  Each FauxTweet has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can FauxLike the FauxTweets on this page.
+#### Home page
 
-* `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
+This page displays the ten most recent Businesses and their reviews, as well as a navigation bar with login/signup or logout buttons. Each Business has an update and delete button if it belongs to the currently logged in user. Logged in users can add reviews to the Businesses on this page.
 
-## `/fauxtweets`
+* **Request:**
+  * **GET /**
+  * **POST /bus/:id/reviews**
+  * **DELETE /bus/:id/reviews**
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+## BUSINESSES 🏪
 
-* `POST /fauxtweets`
+### `/bus`
 
-## `/fauxtweets/:id`
+#### New Business page
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+This page displays a form with which a logged in user can create a new Business, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+* **Request:**
+  * **POST /bus**
+
+### `/bus/:id`
+
+#### Business detail page
+
+This page displays individual Businesses with associated Reviews, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Business, this page also displays an update and delete button. Logged in users can add reviews to the Business. The logged in owners of those reviews can update or delete them.
+
+* **Request:**
+  * **GET /bus/:id**
+  * **POST /bus/:id/reviews**
+  * **PUT /bus/:id**
+  * **DELETE /bus/:id**
+  * **DELETE /bus/:id/reviews**
+
+## REVIEWS ⭐️
+
+### `/reviews/:id`
+
+#### Review detail page
+
+This page displays individual Reviews, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Review, this page also displays an update and delete button. 
+
+* **Request:**
+  * **GET /reviews/:id**
+  * **PUT /reviews/:id**
+  * **DELETE /reviews/:id**
+
+## IMAGES 📸
+
+### `/bus/:id/images`
+
+#### Business Images
+
+Logged in users can add images to the Business. The logged in owners of those images can delete them.
+
+* **Request:**
+  * **POST /bus/:id/images**
+  * **DELETE /bus/images/:image_id**
