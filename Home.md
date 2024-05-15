@@ -6,7 +6,7 @@ This is a clone of the Yelp website, but we are Welp. The following technologies
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
 
-## [Features List](https://github.com/ckang021/welp/wiki/Features-List) 📋
+## [Features List](https://github.com/ckang021/welp/wiki/Features-List-%F0%9F%93%8B) 📋
 A detailed list of all the features and functionalities.
 
 ## [Database Schema](https://github.com/ckang021/welp/wiki/Database-Schema-%F0%9F%93%8A) 📊
