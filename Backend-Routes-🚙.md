@@ -408,7 +408,7 @@ Delete an existing image for a Business.
 * **Error Response: Couldn't find a Business Image with the specified id**
   * **Status Code:** 404
 
-## Add Query Filters to Get All Businesses 🔎
+## ADD QUERY FILTERS TO GET ALL BUSINESSES 🔎
 
 ### Query Filters on Search 
 Return spots filtered by query parameters.
