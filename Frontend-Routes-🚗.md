@@ -94,5 +94,5 @@ Logged in users can add images to the Business. The logged in owners of those im
 This page allows users to search for Businesses and apply various filters to refine the search results.
 
 * **Request:**
-  * **POST /bus**
+  * **POST /bus?query**
   * **GET /bus?query=example&minPrice=0&maxPrice=100&page=1&size=10**
