@@ -1,5 +1,3 @@
-Welcome to the welp wiki!
-
 # Welcome to the `Welp` wiki! 👨‍💻
 This is a clone of the Yelp website, but we are Welp. The following technologies were used to create this clone:
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
