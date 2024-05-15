@@ -83,5 +83,6 @@ This page displays individual Reviews, as well as a navigation bar with login/si
 Logged in users can add images to the Business. The logged in owners of those images can delete them.
 
 * **Request:**
+  * **GET /bus/:id**
   * **POST /bus/:id/images**
   * **DELETE /bus/images/:image_id**
