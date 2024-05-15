@@ -410,6 +410,7 @@ Delete an existing image for a Business.
 
 ## Add Query Filters to Get All Businesses 🔎
 
+### Query Filters on Search 
 Return spots filtered by query parameters.
 
 * **Require Authentication:** false
