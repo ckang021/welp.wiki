@@ -12,7 +12,7 @@ A detailed list of all the features and functionalities.
 ## [Database Schema](https://github.com/ckang021/welp/wiki/Database-Schema) 📊
 A schema of our entire database and all tables.
 
-## [User Stories](https://github.com/ckang021/welp/wiki/User-Stories) 📚
+## [User Stories](https://github.com/ckang021/welp/wiki/User-Stories-%F0%9F%93%9A) 📚
 A rundown of the user experience on Welp.
 
 ## [Backend-API Routes ](https://github.com/ckang021/welp/wiki/Backend-Routes-%F0%9F%9A%99) 🚙
