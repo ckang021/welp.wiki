@@ -32,7 +32,7 @@
 | category       | string       | not null              |
 | hours          | string       | not null              |
 | description    | string(200)  | not null              |
-| preivew_image  | string       | not null              |
+| preview_image  | string       | not null              |
 | created_at     | datetime     | not null              |
 | updated_at     | datetime     | not null              |
 
