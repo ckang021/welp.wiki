@@ -19,12 +19,19 @@
 | created_at       | datetime     | not null                  |
 | updated_at       | datetime     | not null                  |
 
+## `categories`
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | not null, primary key |
+| name           | string(20)   | not null              |
+
 ## `businesses`
 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
 | owner_id       | integer      | not null, foreign key |
+| category_id    | integer      | not null, foreign key |
 | name           | string(20)   | not null              |
 | address        | string       | not null              |
 | city           | string       | not null              |
@@ -37,6 +44,7 @@
 | updated_at     | datetime     | not null              |
 
 * `owner_id` references `users` table
+* `category_id` references `categories` table
 
 ## `business_images`
 
