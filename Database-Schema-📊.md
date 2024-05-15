@@ -1,6 +1,6 @@
 # **Database Schema** 📊
 
-<img width="991" alt="Welp DB Schema" src="https://github.com/ckang021/welp/assets/143563900/63ebd845-c3e3-476e-b940-ecd345f8b527">
+<img width="781" alt="Welp DB schema" src="https://github.com/ckang021/welp/assets/143563900/83c58dca-caae-4866-b9cb-a839781118f5">
 
 
 ## `users`
