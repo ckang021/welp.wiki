@@ -47,7 +47,7 @@
     * Show all listings.
 
 * As a logged-in user or visitor, be able to see the details of a listing.
-  * Route: `/:business_id`
+  * Route: `/:bus_id`
     * Show a listing, including details and reviews.
 
 * As a logged-in user, be able to see all owned businesses.
@@ -63,13 +63,13 @@
 ### Update business
 
 * As a logged-in user, be able to edit/update owned business listings.
-  * Route: `/:business_id`
+  * Route: `/:bus_id`
     * Update details of a business owned by current user. Upon submission, redirect to updated business details page at <route>.
 
 ### Delete business
 
 * As a logged-in user, be able to delete owned business listings.
-  * Route: `/:business_id`
+  * Route: `/:bus_id`
     * Delete a business owned by current user. Upon deletion, redirect to page listing of all business owned by current user at <route>.
 
 ## Reviews ⭐️
@@ -77,46 +77,46 @@
 ### View reviews
 
 * As a logged-in user or visitor, be able to see all reviews of a business.
-  * Route: `/:business_id/reviews`
+  * Route: `/:bus_id/reviews`
     * Show all reviews of a listing.
 
 ### Create review
 
 * As a logged-in user, be able to create/submit a review of a business.
-  * Route: `/:business_id/reviews`
+  * Route: `/:bus_id/reviews`
     * Create and post a review, including a rating, of a business not owned by current user.
 
 ### Update review
 
 * As a logged-in user, be able to edit/update reviews.
-  * Route: `/:business_id/reviews`
+  * Route: `/:bus_id/reviews`
     * Update a review and rating posted by current user.
 
 ### Delete review
 
 * As a logged-in user, be able to delete reviews.
-  * Route: `/:business_id/reviews`
+  * Route: `/:bus_id/reviews`
     * Delete a review and rating posted by current user.
 
 ## Business Images 📸
 
 ### View Images
 * Logged in or visiting users can view images of the specific business that they visit and can also see their preview image when searching for varying businesses.
- * Route: `/:business_id`
+ * Route: `/:bus_id`
 
 ### Create Images 
 * Logged in users that own the business can create images to be displayed on their business landing page.
 * Utilizing links from their images, they can enter them into the business form page to be added into their landing page.
 * Images will appear at the top of the landing page for users to see right away.
 * If I am not the owner of this business, I will not have any access to editing the business landing page
- * Route: `/:business_id`
+ * Route: `/:bus_id`
 
 ### Remove Images
 * Logged in users that own the business can remove any images that may seem uncorrelated to the user’s owned business.
 * If I am the owner of the business, I should be able to see a edit business button
 * In doing so, I can see the images that are already uploaded and would just need to delete them. 
 * Once I click done, the images I deleted should be gone on the business landing page
- * Route: `/:business_id/image_id`
+ * Route: `/:bus_id/image_id`
 
 ## Search/Filter 🔎
 
@@ -125,11 +125,11 @@
 * The search bar will say “Search for businesses here…”
 * In entering the search, I should see a list of businesses or specific business based on what was searched for by name
 * Filtered searches, should see it filtered by location, average star rating, or reviews.
- * Route: `/:business_id/<pagination/search>`
+ * Route: `/:bus_id/<pagination/search>`
 
 
 ### Creating Search/Filters
 * When I type in a business name, I should see a result of the business load onto the page
 * When I filter the businesses by location, average star rating, or by reviews, I should see a list of businesses load onto the page.
-* Route: `/:business_id/<pagination/search>`
+* Route: `/:bus_id/<pagination/search>`
 
