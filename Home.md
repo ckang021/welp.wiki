@@ -18,3 +18,6 @@ A rundown of the user experience on Welp.
 ## [Backend-API Routes ](https://github.com/ckang021/welp/wiki/Backend-Routes-%F0%9F%9A%99) 🚙
 All of our backend endpoints.
 
+## [Frontend Routes](https://github.com/ckang021/welp/wiki/Frontend-Routes-%F0%9F%9A%97) 🚗
+All of our frontend endpoints.
+
