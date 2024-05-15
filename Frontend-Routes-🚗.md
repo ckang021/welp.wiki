@@ -84,3 +84,15 @@ Logged in users can add images to the Business. The logged in owners of those im
   * **GET /bus/:id**
   * **POST /bus/:id/images**
   * **DELETE /bus/images/:image_id**
+
+## SEARCH/FILTER 🔎
+
+### `/bus`
+
+#### Search and Filter page
+
+This page allows users to search for Businesses and apply various filters to refine the search results.
+
+* **Request:**
+  * **GET /bus**
+  * **GET /bus?query=example&minPrice=0&maxPrice=100&page=1&size=10**
