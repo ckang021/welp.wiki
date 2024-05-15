@@ -2,7 +2,7 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## USER AUTHENTICATION/AUTHORIZATION
+## USER AUTHENTICATION/AUTHORIZATION 👥
 
 ### All endpoints that require authentication
 
@@ -209,7 +209,7 @@ Creates a new user, logs them in as the current user, and returns the current us
     }
     ```
 
-## BUSINESS
+## BUSINESS 🏪
 
 ### Get all Businesses
 
@@ -315,7 +315,7 @@ Deletes an existing business.
 * **Error Response: Couldn't find a Business with the specified id**
   * **Status Code:** 404
 
-## REVIEWS
+## REVIEWS ⭐️
 
 ### Get all Reviews of the Current User
 
@@ -333,9 +333,7 @@ Returns all the reviews written by the current user.
 
 Returns all the reviews that belong to a business specified by id.
 
-* **Require
-
- Authentication:** false
+* **Require Authentication:** false
 * **Request:**
   * **Method:** GET
   * **URL:** `/api/bus/:bus_id/reviews`
@@ -393,7 +391,7 @@ Delete an existing review.
 * **Error Response: Couldn't find a Review with the specified id**
   * **Status Code:** 404
 
-## IMAGES
+## IMAGES 📸
 
 ### Delete a Business's Image
 
@@ -410,7 +408,7 @@ Delete an existing image for a Business.
 * **Error Response: Couldn't find a Business Image with the specified id**
   * **Status Code:** 404
 
-## Add Query Filters to Get All Businesses
+## Add Query Filters to Get All Businesses 🔎
 
 Return spots filtered by query parameters.
 
