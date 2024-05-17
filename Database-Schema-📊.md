@@ -15,7 +15,7 @@
 | hashed_password  | string(20)   | not null, unique          |
 | city             | string       |                           |
 | state            | string       |                           |
-| preview_image    | string       |                           |
+| profile_pic      | string       |                           |
 | created_at       | datetime     | not null                  |
 | updated_at       | datetime     | not null                  |
 
