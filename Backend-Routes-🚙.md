@@ -411,7 +411,7 @@ Delete an existing image for a Business.
 ## ADD QUERY FILTERS TO GET ALL BUSINESSES 🔎
 
 ### Query Filters on Search 
-Return spots filtered by query parameters.
+Return businesses filtered by query parameters.
 
 * **Require Authentication:** false
 * **Request:**
